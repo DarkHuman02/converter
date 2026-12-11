@@ -1,7 +1,9 @@
+
 @props([
     'categories' => [],
     'activeCategory' => null,
 ])
+
 
 <nav class="category-nav" aria-label="Navigasi Kategori Konversi">
     <a

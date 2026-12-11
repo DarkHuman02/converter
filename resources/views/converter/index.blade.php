@@ -1,3 +1,5 @@
+
+
 @extends('layouts.app')
 
 @section('title')
@@ -15,3 +17,5 @@
         @include('converter.partials.category-form')
     @endif
 @endsection
+
+?>
