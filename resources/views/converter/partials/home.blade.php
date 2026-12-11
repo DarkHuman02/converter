@@ -15,10 +15,7 @@
 
     <div class="category-grid">
         @foreach ($categories as $categoryKey => $categoryLabel)
-            <a
-                href="{{ route('converter.show', ['category' => $categoryKey]) }}"
-                class="category-card"
-            >
+            <a href="{{ route('converter.show', ['category' => $categoryKey]) }}" class="category-card">
                 <div>
                     <h2 class="category-card-title">{{ $categoryLabel }}</h2>
                     <p class="category-card-desc">
