@@ -1,5 +1,4 @@
 
-
 @props([
     'result' => null,
     'unitLabels' => [],

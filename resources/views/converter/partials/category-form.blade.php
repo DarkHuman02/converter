@@ -39,8 +39,7 @@
         method="POST"
         action="{{ route('converter.convert', ['category' => $activeCategory]) }}"
         class="converter-form"
-        novalidate
-    >
+        novalidate>
         @csrf
 
         <div class="form-group">
@@ -117,5 +116,4 @@
 
 <x-conversion-result
     :result="session('conversionResult')"
-    :unit-labels="$unitLabels"
-/>
+    :unit-labels="$unitLabels"/>
